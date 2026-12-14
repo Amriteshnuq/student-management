@@ -106,4 +106,3 @@ Amritesh Kumar
 
 GitHub: https://github.com/Amriteshnuq
 
-**Note:** Only retain features and test results that have actually been implemented and verified. The custom domain and HTTPS enhancement is not yet implemented.
