@@ -1,2 +1,3 @@
+#Add PyMySQL dependency for AWS Lambda database connectivity with Amazon RDS MySQL.
 
 PyMySQL==1.1.1
