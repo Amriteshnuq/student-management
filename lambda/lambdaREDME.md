@@ -1,5 +1,5 @@
 
-AWS Lambda Reporting
+## AWS Lambda Reporting
 
 1. Create Lambda Execution Role
 
@@ -29,7 +29,7 @@ sns:Publish (optional)
 
 Restrict permissions to the required Secret, S3 bucket and SNS topic ARNs.
 
-2. Create Lambda Function
+## 2. Create Lambda Function
 
 Navigate to:
 
@@ -63,7 +63,7 @@ Subnets: PRIVATE-SUBNET-1A and PRIVATE-SUBNET-1B
 
 Security Group: Student-Lambda-SG
 
-3. Configure RDS Access
+## 3. Configure RDS Access
 
 Add an inbound rule to Student-RDS-SG:
 
@@ -79,7 +79,7 @@ MySQL/Aurora
 
 Student-Lambda-SG
 
-4. Install PyMySQL
+## 4. Install PyMySQL
 
 Open AWS CloudShell and execute:
 
@@ -96,7 +96,7 @@ nano package/lambda_function.py
 
 Add the Python code to retrieve database credentials, connect to RDS, fetch student records, generate a CSV report and upload it to S3.
 
-5. Create ZIP Package
+## 5. Create ZIP Package
 
 cd package
 zip -r ../student-report.zip .
@@ -105,7 +105,7 @@ Upload student-report.zip to:
 
 Lambda → Student-Daily-Report → Code → Upload from
 
-6. Configure Environment Variables
+## 6. Configure Environment Variables
 
 Navigate to:
 
@@ -129,7 +129,7 @@ Your SNS topic ARN (optional)
 
 Database credentials must remain in Secrets Manager.
 
-7. Configure Lambda Settings
+## 7. Configure Lambda Settings
 
 Navigate to:
 
@@ -157,7 +157,7 @@ CloudWatch Logs
 
 SNS (optional)
 
-8. Test Lambda Function
+## 8. Test Lambda Function
 
 Navigate to:
 
@@ -173,7 +173,7 @@ Test JSON:
 
 Click Test.
 
-9. Verify Execution
+## 9. Verify Execution
 
 Check:
 
@@ -196,7 +196,7 @@ Example:
 
 daily-report-YYYY-MM-DD.csv
 
-10. Final Result
+##  10. Final Result
 
 Successfully configured AWS Lambda to:
 
@@ -209,7 +209,5 @@ Fetch student records.
 Generate CSV reports.
 
 Upload reports to Amazon S3.
-
-Send optional SNS notifications.
 
 Technologies: AWS Lambda | Python 3.12 | PyMySQL | IAM | RDS | S3 | Secrets Manager | SNS | CloudWatch
