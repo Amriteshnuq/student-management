@@ -25,3 +25,17 @@ Lambda requires `secretsmanager:GetSecretValue` permission.
 - No hardcoded database passwords.
 - IAM-based access control.
 - Credentials are encrypted.
+
+
+
+## Key/value pairs.
+Chose plaintext.
+JSON CODE
+{
+  "host": "database-1.cjiayus2qm1i.ap-south-1.rds.amazonaws.com",
+  "username": "admin",
+  "password": "XXXXXXXXXXXXX",
+  "dbname": "studentdb",
+  "port": 3306
+}
+
