@@ -1,0 +1,5 @@
+student_id,student_name,email,age,course
+1,Rahul Kumar,rahul@gmail.com,,AWS Cloud Computing
+2,Amit Sharma,amit@gmail.com,,Java Full Stack
+3,Priya Singh,priya@gmail.com,,Python Development
+4,Neha Verma,neha@gmail.com,,DevOps Engineering
