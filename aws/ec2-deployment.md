@@ -115,9 +115,9 @@ src/main/resources/application.properties
 
 Example configuration:
 
-spring.datasource.url=jdbc:mysql://YOUR_RDS_ENDPOINT:3306/studentdb
-spring.datasource.username=${DB_USERNAME}
-spring.datasource.password=${DB_PASSWORD}
+spring.datasource.url=jdbc:mysql://database-1.cjiayus2qm1i.ap-south-1.rds.amazonaws.com:3306/studentdb
+spring.datasource.username=${xxxxxxxxx}
+spring.datasource.password=${xxxxxxxxxx}
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
